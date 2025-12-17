@@ -2,9 +2,9 @@
 // Config: update your links
 // ---------------------------
 const CONFIG = {
-  email: "pavithraannu2003@gmail.com", // change to your email
-  linkedin: "https://www.linkedin.com/in/pavithravenkatesan2003/", // change
-  github: "https://github.com/pavithrav1323" // change
+  email: "umasaraswathi22@gmail.com", // change to your email
+  linkedin: "https://www.linkedin.com/in/umasaraswathi/", // change
+  github: "https://github.com/Uma22saraswathi" // change
 };
 
 // ---------------------------
@@ -271,9 +271,9 @@ copyEmailBtn?.addEventListener("click", async () => {
 // ---------------------------
 
 // 1) EmailJS config (update public key)
-const EMAILJS_PUBLIC_KEY = "eQxJVWKsAWS_bxNu9";
-const EMAILJS_SERVICE_ID = "service_hnk8ipq";
-const EMAILJS_TEMPLATE_ID = "template_1wtwhh9";
+const EMAILJS_PUBLIC_KEY = "pP6pOA_V6hGuleQ-R";
+const EMAILJS_SERVICE_ID = "service_cyfheqh";
+const EMAILJS_TEMPLATE_ID = "template_t7w4426";
 
 // 2) Load + init EmailJS (safe)
 if (window.emailjs) {
